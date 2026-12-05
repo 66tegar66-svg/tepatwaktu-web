@@ -20,3 +20,7 @@ mata kuliah dengan deadline tugas yang sering tumpang tindih.
 4. Sistem menyimpan tugas dan menampilkannya di Dashboard dengan kode warna urgensi.
 5. Sistem mengirim pengingat otomatis H-3, H-1, dan hari-H.
 6. Pengguna dapat menandai tugas sebagai selesai.
+
+## 3. Feature Breakdown
+
+## 4. Tech Stack Plan
